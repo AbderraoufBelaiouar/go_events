@@ -3,7 +3,7 @@ version: '3.8'
 services:
   api:
     build: .
-    container_name: recipe-app-api
+    container_name: events-app-api
     ports:
       - "8080:8080" # Match your app’s port
     volumes:
