@@ -22,7 +22,6 @@ A modern, RESTful backend for managing events, users, and attendees, featuring J
 The project follows a standard Go project layout to separate concerns and improve maintainability.
 
 ```
-```
 .
 ├── cmd/
 │   ├── api/                # Main application entry point and HTTP handlers
@@ -50,8 +49,6 @@ The project follows a standard Go project layout to separate concerns and improv
 ├── docker-compose.yaml     # Docker Compose configuration
 ├── go.mod                  # Go module dependencies
 └── README.md
-```
-.
 ```
 
 ## Getting Started
