@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: recipe-app-api
+    ports:
+      - "8080:8080" # Match your app’s port
+    volumes:
+      - .:/app       # Mount local source into container
+      - ./tmp:/app/tmp # Optional: mount tmp dir
+      - ./testdata:/app/testdata # Optional: mount testdata dir
+    environment:
+      - TZ=UTC       # Optional: set timezone
+    # Enable interactive terminal (optional)
+    stdin_open: true
+    tty: true
